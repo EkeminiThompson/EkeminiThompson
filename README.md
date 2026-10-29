@@ -1,129 +1,90 @@
-# Ekemini Thompson
+# Hi, I'm Ekemini Thompson 👋
 
-**AI Research Engineer · Machine Learning Engineer · Author**  
-vergelAI · Nigeria
+**Researcher and Senior Software Engineer · Domain-adaptive time-series modelling · Founder, VerifyJobs.org**
 
----
-
-## Professional Profile
-
-I build production-grade AI systems that combine semantic understanding, domain-adaptive LLMs, and reliable MLOps. My work spans intelligent matching infrastructure, multimodal systems, specialized language models, and applied machine learning in healthcare, aviation, and recruitment.
-
-**Core Expertise**
-- Semantic and hybrid matching systems (job matching / recruitment infrastructure)
-- Domain-adaptive fine-tuning of LLMs (Llama-3 and related models)
-- Multimodal AI systems (text + image scientific query processing)
-- Production ML microservices (FastAPI, Docker, real-time inference)
-- Predictive analytics and specialized applications (aviation, healthcare, fraud detection)
-- End-to-end MLOps and scalable deployment
+I work on machine learning for multivariate sensor time series under distribution shift, and I build production ML systems: anomaly and fraud detection, semantic matching, and monitored pipelines with drift detection. Based in Nigeria, with over a decade of applying AI and data to public problems across Africa.
 
 ---
 
-## Research Profiles (Click to Navigate)
+## 🔬 Research focus
 
-- **ResearchGate**: [https://www.researchgate.net/profile/Ekemini_Thompson](https://www.researchgate.net/profile/Ekemini_Thompson)  
-  (Main profile with full-text papers on Llama-3 fine-tuning, Fitness-to-Fly, Multimodal Chatbot, Quantum Neuromorphic Computing, etc.)
+My PhD research (Computer Science, Nnamdi Azikiwe University, 2023 to 2026) is on **domain-adaptive prognostic modelling of multivariate sensor time series under distribution shift**, using:
 
-- **Google Scholar**: [https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en](https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en)  
-  (Citation profile – Dual-Encoder Semantic Matching, Llama-3 Aviation QA, Multimodal AI Chatbot, Quantum Neuromorphic, Holographic Neural Interfaces, Diabetes Prediction, and more)
+- MMD and Wasserstein-1 distance for measuring domain discrepancy
+- Adversarial alignment and contrastive learning
+- Weibull survival models for remaining useful life
 
-- **Academia.edu**: Search “Ekemini Thompson” or direct paper links, e.g  
-  (Key papers hosted here include Quantum Neuromorphic Computing and Multimodal AI Chatbot)
+The approach reduced domain discrepancy by **60 to 68%** and transferred successfully to real industrial facility data.
 
-- **Personal Research / Author Site**: [https://ekemini-thompson.netlify.app/](https://ekemini-thompson.netlify.app/)
-
----
-
-## Selected Publications & Research (with Direct Links)
-
-### Core AI / ML Papers
-- **Domain-Adaptive Fine-Tuning of Llama-3-8B for Aviation Question-Answering: A Scalable Framework for Factuality and Safety**  
-  ResearchGate (Sep 2025) → [View on ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson)
-
-- **AI-Driven Automated Fitness-to-Fly Assessment for Pregnant Air Travelers: A Production-Ready Machine Learning Microservice Framework**  
-  ResearchGate (Sep 2025) → [View on ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson)
-
-- **A Multimodal AI Chatbot for Scientific Query Processing: Integrating Text and Image Analysis with Secure Model Loading**  
-  ResearchGate / Academia.edu → [ResearchGate profile](https://www.researchgate.net/profile/Ekemini_Thompson) | [Academia.edu PDF](https://www.academia.edu/143210893/A_Multimodal_AI_Chatbot_for_Scientific_Query_Processing_Integrating_Text_and_Image_Analysis_with_Secure_Model_Loading_Ekemini_Thompson)
-
-- **Dual-Encoder Semantic Matching with Remote LoRA Fine-Tuning and Vector Database A/B Testing for Scalable Intelligent Recruitment Infrastructure**  
-  Listed on Google Scholar & ResearchGate → [Google Scholar](https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en) | [ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson)
-
-### Exploratory / Theoretical Work
-- **Quantum Neuromorphic Computing for Adaptive Exascale Systems**  
-  Academia.edu / ResearchGate (2025) → [Academia.edu PDF](https://www.academia.edu/129483875/Quantum_Neuromorphic_Computing_for_Adaptive_Exascale_Systems_Ekemini_Thompson) | [ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson)
-
-- **Holographic Neural Interfaces for Augmented Cognitive Systems**  
-  Academia.edu / ResearchGate → [ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson) | Google Scholar listing
-
-### Other Listed Works
-- Development of a Predictive Machine Learning Model for Diabetes Using Stacked Ensemble Approach  
-- Online University Academic Advisor (earlier work) → [Academia.edu](https://www.academia.edu/29162611/ONLINE_UNIVERSITY_ACADEMIC_ADVISOR_Ekemini_Thompson_pdf)
-
-*(Full list and full-text downloads available on the ResearchGate and Google Scholar profiles above.)*
+**Interests:** domain adaptation for time series · prognostics and remaining useful life · automated time-series anomaly detection · foundation models for temporal data · survival analysis · monitoring and drift detection of deployed models
 
 ---
 
-## Education
+## 🚀 What I'm building
 
-| Degree | Field | Institution | Notes |
-|--------|-------|-------------|-------|
-| **M.Sc.** | Software Engineering | Godfrey Okoye University | — |
-| **B.Sc. / Distinction** | Computer Science | Obong University | Best Computer Science Dept. Graduating Student |
-
----
-
-## Industry Experience
-
-### AI Research / Machine Learning Engineer | vergelAI (Current)
-- Building intelligent systems, ethical AI frameworks, and production ML solutions.
-- Research and engineering work spanning semantic matching, specialized LLMs, multimodal systems, and applied domains (healthcare, aviation).
-- Author and public communicator on AI and societal topics.
-
-### Prior Engineering & Applied ML Work
-- Production systems in predictive maintenance, fraud detection, NLP automation, and recommendation-style matching.
-- Public technical writing and open project documentation on DEV Community and GitHub.
+- **[VerifyJobs.org](https://verifyjobs.org)**: a free tool that scores job postings 0 to 100 for fraud risk. It combines 50+ rule-based signals with XGBoost and BERT models (AUC 0.819) and has a Chrome extension. Recognised among the Top 5 digital solutions in Nigeria's Northwest zone by NITDA / Digital Nigeria.
+- **vergelAI**: I lead engineering for the multi-product platform behind VerifyJobs, Clockeet and IJMD.org (LLM integration, backend services, deployment pipelines).
+- **ArtPlace Africa**: co-founder of a marketplace connecting African artists with buyers across Nigeria and Ghana.
 
 ---
 
-## Selected Open Projects (GitHub)
+## 🛠️ Tech stack
 
-- [multimodal-chatbot-app](https://github.com/EkeminiThompson/multimodal-chatbot-app) – Multimodal chatbot (text + image)
-- [air-quality-prediction](https://github.com/EkeminiThompson/air-quality-prediction)
-- [SmartMarketPriceTracker](https://github.com/EkeminiThompson/SmartMarketPriceTracker) – ARIMA + LSTM agricultural price prediction
-- [diabetes_risk_prediction](https://github.com/EkeminiThompson/diabetes_risk_prediction)
-- [fit_to_fly](https://github.com/EkeminiThompson) (related private/public work)
-- [Credit-Card-Fraud-Detection-with-FastAPI](https://github.com/EkeminiThompson) and other production ML repos
-- Full profile: [https://github.com/EkeminiThompson](https://github.com/EkeminiThompson)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
----
-
-## Books & Writing
-
-- **The Great Fragmentation** (2026) – [Amazon](https://www.amazon.com/author/ekemini-thompson)
-- **Agentic Collaboration** and other AI / societal titles – [Amazon Author Page](https://www.amazon.com/stores/author/B0GWSW1HJ2)
-
----
-
-## Technical Skills
-
-**Languages & Frameworks**  
-Python · FastAPI · PyTorch / TensorFlow · Docker · Node.js / TypeScript
-
-**AI/ML**  
-LLMs (Llama-3 family, domain fine-tuning) · Embeddings & vector search · Multimodal models · Semantic / hybrid retrieval · Classical ML (XGBoost, ensembles, predictive models)
-
-**Infrastructure**  
-FastAPI microservices · Docker · Redis / MongoDB patterns · CI/CD · Production inference serving
+**Time series and prognostics:** domain adaptation, MMD / Wasserstein distances, adversarial and contrastive learning, Weibull survival models, anomaly detection, ARIMA and LSTM forecasting
+**ML and AI:** XGBoost, stacked ensembles, BERT, transformers, LoRA / PEFT, multimodal models, vector databases and semantic search
+**Engineering:** Python, SQL, Java, JavaScript, FastAPI, Docker, CI/CD, AWS, Prometheus / Grafana, drift detection
 
 ---
 
-## Connect
+## 📌 Selected projects
 
-- **Personal site**: [https://ekemini-thompson.netlify.app/](https://ekemini-thompson.netlify.app/)
-- **LinkedIn**: [https://www.linkedin.com/in/ekemini-thompson](https://www.linkedin.com/in/ekemini-thompson) (or ng.linkedin.com/in/ekemini-thompson)
-- **GitHub**: [https://github.com/EkeminiThompson](https://github.com/EkeminiThompson)
-- **ResearchGate**: [https://www.researchgate.net/profile/Ekemini_Thompson](https://www.researchgate.net/profile/Ekemini_Thompson)
-- **Google Scholar**: [https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en](https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en)
-- **Amazon Author**: [https://www.amazon.com/author/ekemini-thompson](https://www.amazon.com/author/ekemini-thompson)
-- **Email**: ekemini.thompson@outlook.com
+| Project | Description |
+|---|---|
+| Real-Time-Predictive-Maintenance-System-for-Aircraft | Real-time predictive maintenance for aircraft |
+| Llama-3 aviation QA | Llama-3-8B fine-tuned with LoRA for aviation question-answering, evaluated for factuality and safety |
+| [SmartMarketPriceTracker](https://github.com/EkeminiThompson/SmartMarketPriceTracker) | ARIMA + LSTM agricultural price prediction |
+| [air-quality-prediction](https://github.com/EkeminiThompson/air-quality-prediction) | Air-quality forecasting |
+| [diabetes_risk_prediction](https://github.com/EkeminiThompson/diabetes_risk_prediction) | Stacked-ensemble diabetes model trained partly on Nigerian teaching-hospital data |
+| brain_diseases | Multilevel framework for Alzheimer's and Parkinson's prediction |
+| Credit-Card-Fraud-Detection-with-FastAPI | Fraud detection served as a FastAPI microservice |
+| [multimodal-chatbot-app](https://github.com/EkeminiThompson/multimodal-chatbot-app) | Chatbot for scientific queries using text and image analysis |
+
+---
+
+## 📚 Selected publications
+
+- **Dual-Encoder Semantic Matching with Remote LoRA Fine-Tuning and Vector Database A/B Testing for Scalable Intelligent Recruitment Infrastructure**, *International Journal of Machines and Data* (2026)
+- **Domain-Adaptive Fine-Tuning of Llama-3-8B for Aviation Question-Answering: Enhancing Factuality and Safety in Specialized Large Language Models**, *vergelAI* (2025)
+- **A Multilevel Computational Framework for Brain Disease Prediction**, Godfrey Okoye University IT Conference (2024)
+- **Development of a Predictive Machine Learning Model for Diabetes Using Stacked Ensemble Approach**, with J. Agbogun and N. Benjamin, *International Journal of Advances in Artificial Intelligence Trends* (2023)
+
+Full list: [Google Scholar](https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Ekemini_Thompson)
+
+---
+
+## 🎓 Education and community
+
+- **PhD, Computer Science**, Nnamdi Azikiwe University (2023 to 2026)
+- **MSc, Computer Science**, Godfrey Okoye University (2021 to 2023), CGPA 4.0/5.0
+- **BSc, Computer Science**, Obong University (2011 to 2015), Outstanding Graduate Student Award
+- Former lecturer and data scientist at ML Tech Institute, and mentor to around 100 young developers and students
+
+---
+
+## 📫 Connect
+
+[![Website](https://img.shields.io/badge/Website-ekemini--thompson.netlify.app-0A66C2?style=flat)](https://ekemini-thompson.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ekemini-thompson)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Q5-GtIQAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ekemini_Thompson)
+[![Email](https://img.shields.io/badge/Email-ekemini.thompson@outlook.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ekemini.thompson@outlook.com)
