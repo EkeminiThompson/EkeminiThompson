@@ -8,7 +8,7 @@ I work on machine learning for multivariate sensor time series under distributio
 
 ## 🔬 Research focus
 
-My PhD research (Computer Science, Nnamdi Azikiwe University, 2023 to 2026) is on **domain-adaptive prognostic modelling of multivariate sensor time series under distribution shift**, using:
+My research (Computer Science, Nnamdi Azikiwe University, 2023 to 2026) is on **domain-adaptive prognostic modelling of multivariate sensor time series under distribution shift**, using:
 
 - MMD and Wasserstein-1 distance for measuring domain discrepancy
 - Adversarial alignment and contrastive learning
@@ -74,7 +74,6 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=Q5-GtIQAAA
 
 ## 🎓 Education and community
 
-- **PhD, Computer Science**, Nnamdi Azikiwe University (2023 to 2026)
 - **MSc, Computer Science**, Godfrey Okoye University (2021 to 2023), CGPA 4.0/5.0
 - **BSc, Computer Science**, Obong University (2011 to 2015), Outstanding Graduate Student Award
 - Former lecturer and data scientist at ML Tech Institute, and mentor to around 100 young developers and students
