@@ -4,7 +4,7 @@
 
 I build machine learning systems that hold up outside the lab: **domain-adaptive models under distribution shift**, **calibrated and explainable clinical predictors**, and **leakage-safe, externally validated pipelines** across neuroimaging, EEG, and multimodal time-series data. Alongside my research, I fine-tune large language models, architect production ML microservices with automated drift monitoring, and write on AI governance and digital policy.
 
-> **Open to Opportunities:** Seeking a **Postdoctoral Research position in AI for Biology, Biomedical Data Science, or Drug Discovery**—applying my background in out-of-distribution generalization, survival modeling, multimodal representation learning, and parameter-efficient adaptation (LoRA/PEFT) to **molecular foundation models**, **generative molecular design**, and **high-stakes clinical/biological systems**.
+> **Open to Opportunities:** Seeking a **Research position in AI for Biology, Biomedical Data Science, or Drug Discovery**—applying my background in out-of-distribution generalization, survival modeling, multimodal representation learning, and parameter-efficient adaptation (LoRA/PEFT) to **molecular foundation models**, **generative molecular design**, and **high-stakes clinical/biological systems**.
 
 ---
 
