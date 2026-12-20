@@ -1,32 +1,32 @@
-# Hi, I'm Ekemini Thompson 👋
+# Ekemini Thompson
 
 **AI researcher (Computer Science) · Machine learning for biomedical data · Senior Software Engineer · Founder, VerifyJobs.org**
 
-I build machine learning that holds up outside the lab: domain adaptation under distribution shift, calibrated and explainable models, and leakage-safe, externally validated prediction from clinical, imaging and EEG data. I also fine-tune large language models and run production ML systems with monitoring and drift detection. Based in Nigeria, with over a decade of applying AI and data to public problems across Africa.
+Ekemini Thompson builds machine learning that holds up outside the lab: domain adaptation under distribution shift, calibrated and explainable models, and leakage-safe, externally validated prediction from clinical, imaging and EEG data. Ekemini also fine-tunes large language models and runs production ML systems with monitoring and drift detection. Based in Nigeria, Ekemini has more than a decade of experience applying AI and data to public problems across Africa.
 
-**Now:** looking for a postdoctoral position in AI for biology and drug discovery, especially molecular foundation models and generative molecular design.
+**Now:** Ekemini is looking for a research position in AI for biology, genomics, and drug discovery, especially molecular foundation models and generative molecular design.
 
 ---
 
 ## 🔬 Research focus
 
-**Researcher (Nnamdi Azikiwe University, 2023 to 2026).** Domain-adaptive prognostic modelling of multivariate sensor time series under distribution shift, using MMD and Wasserstein-1 distance for domain discrepancy, adversarial alignment and contrastive learning, and Weibull survival models for remaining useful life. The approach reduced domain discrepancy by **60 to 68%** and transferred to real industrial facility data. Code: [NADiP-2025](https://github.com/EkeminiThompson/NADiP-2025) · [NADiP-Corpus](https://github.com/EkeminiThompson/NADiP-Corpus) · companion benchmark NigerStress-PdM (Zenodo).
+**Researcher (Nnamdi Azikiwe University, 2023 to 2026).** Ekemini's research addressed domain-adaptive prognostic modelling of multivariate sensor time series under distribution shift. It used MMD and Wasserstein-1 distance for domain discrepancy, adversarial alignment and contrastive learning, and Weibull survival models for remaining useful life. The approach reduced domain discrepancy by **60 to 68%** and transferred to real industrial facility data. Code: [NADiP-2025](https://github.com/EkeminiThompson/NADiP-2025) · [NADiP-Corpus](https://github.com/EkeminiThompson/NADiP-Corpus) · companion benchmark NigerStress-PdM (Zenodo).
 
 **Biomedical machine learning (2024 to present).**
 - Multilevel prediction of Alzheimer's and Parkinson's disease from clinical, neuroimaging and EEG features, with leakage-safe, confound-aware evaluation and external validation on public cohorts (OASIS-3, OpenNeuro ds007526 and ds002778). [Software and data (Zenodo)](https://doi.org/10.5281/zenodo.24102101)
-- A verified audit of two open Parkinson's EEG cohorts: composition, clinical variables, acquisition differences and data-quality notes.
-- **ClinAssist Nigeria:** calibration, controlled distribution shift, CORAL adaptation and TreeSHAP explanation stability on a public benchmark (explicitly not a clinical validation).
+- A verified audit of two open Parkinson's EEG cohorts, covering composition, clinical variables, acquisition differences and data-quality notes.
+- **ClinAssist Nigeria:** a study of calibration, controlled distribution shift, CORAL adaptation and TreeSHAP explanation stability on a public benchmark (explicitly not a clinical validation).
 
-**Large language models.** LoRA fine-tuning of Llama-3-8B for aviation question-answering on a single T4 GPU (4-bit quantisation): ROUGE-L 0.352 to 0.502, and refusals on adversarial prompts from 60% to 100%. Dual-encoder semantic matching with remote LoRA fine-tuning and vector-database A/B testing.
+**Large language models.** Ekemini fine-tuned Llama-3-8B with LoRA for aviation question-answering on a single T4 GPU (4-bit quantisation), raising ROUGE-L from 0.352 to 0.502 and refusals on adversarial prompts from 60% to 100%. Ekemini also developed dual-encoder semantic matching with remote LoRA fine-tuning and vector-database A/B testing.
 
 **Interests:** foundation models and parameter-efficient adaptation for scientific data · AI-guided drug discovery and molecular design (learning and moving into) · calibration and explanation stability · multimodal learning across imaging, signals and tabular data · domain adaptation for time series · global burden of disease and health metrics
 
 ---
 
-## 🚀 What I'm building
+## 🚀 What Ekemini is building
 
-- **[VerifyJobs.org](https://verifyjobs.org)**: a free tool that scores job postings 0 to 100 for fraud risk. It combines 50+ rule-based signals with XGBoost and BERT models (AUC 0.819) and has a Chrome extension. Over 3,000 scans so far. Recognised among the **Top 5 digital solutions, Northwest zone, NITDA / Digital Nigeria (Sep 2026)**.
-- **vergelAI**: I lead engineering for the multi-product platform behind VerifyJobs, Clockeet and IJMD.org (LLM integration, backend services, deployment pipelines).
+- **[VerifyJobs.org](https://verifyjobs.org):** a free tool that scores job postings 0 to 100 for fraud risk. It combines 50+ rule-based signals with XGBoost and BERT models (AUC 0.819) and has a Chrome extension. It has run over 3,000 scans and was recognised among the **Top 5 digital solutions, Northwest zone, NITDA / Digital Nigeria (Sep 2026)**.
+- **vergelAI:** Ekemini leads engineering for the multi-product platform behind VerifyJobs, Clockeet and IJMD.org, covering LLM integration, backend services and deployment pipelines.
 
 ---
 
@@ -42,9 +42,9 @@ I build machine learning that holds up outside the lab: domain adaptation under 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Machine learning and AI:** PyTorch, TensorFlow, scikit-learn, Hugging Face, XGBoost, LightGBM, BERT, LoRA / PEFT and 4-bit quantisation, multimodal models, vector databases (Qdrant, pgvector), semantic search
-**Robustness and evaluation:** domain adaptation (CORAL, MMD, Wasserstein, gradient reversal), calibration, SHAP, leakage-safe and externally validated evaluation, survival models, anomaly detection
-**Biomedical data:** EEG and neuroimaging feature pipelines, BIDS datasets, tabular clinical prediction, global-health metrics (DALYs, YLLs, YLDs)
+**Machine learning and AI:** PyTorch, TensorFlow, scikit-learn, Hugging Face, XGBoost, LightGBM, BERT, LoRA / PEFT and 4-bit quantisation, multimodal models, vector databases (Qdrant, pgvector), semantic search  
+**Robustness and evaluation:** domain adaptation (CORAL, MMD, Wasserstein, gradient reversal), calibration, SHAP, leakage-safe and externally validated evaluation, survival models, anomaly detection  
+**Biomedical data:** EEG and neuroimaging feature pipelines, BIDS datasets, tabular clinical prediction, global-health metrics (DALYs, YLLs, YLDs)  
 **Engineering:** Python, R, SQL, Java, JavaScript, FastAPI, Docker, CI/CD, AWS, Prometheus / Grafana, drift detection
 
 ---
@@ -92,12 +92,12 @@ Full list: [ORCID](https://orcid.org/0009-0006-0072-3905) · [Google Scholar](ht
 - **Researcher, Computer Science (AI)**, Nnamdi Azikiwe University (2023 to 2026)
 - **MSc, Computer Science**, Godfrey Okoye University (2021 to 2023), CGPA 4.0/5.0
 - **BSc, Computer Science**, Obong University (2011 to 2015), CGPA 4.03/5.0, Outstanding Graduate Student Award
-- Abstract reviewer, **CPHIA 2026** (Africa CDC / African Union); Nigeria Jubilee Fellow (2024)
+- Abstract reviewer for **CPHIA 2026** (Africa CDC / African Union); Nigeria Jubilee Fellow (2024)
 - Former lecturer and data scientist at ML Tech Institute; mentor to around 100 young developers and students
 
 ---
 
-## 📫 Connect
+## 📫 Connect with Ekemini
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0072--3905-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0072-3905)
 [![Website](https://img.shields.io/badge/Website-ekemini--thompson.netlify.app-0A66C2?style=flat)](https://ekemini-thompson.netlify.app/)
